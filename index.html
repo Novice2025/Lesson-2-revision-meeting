@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Professional English | Master Training Hub by Daby</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap');
+        
+        :root {
+            --neon-purple: #bc13fe;
+            --neon-green: #39ff14;
+            --neon-yellow: #fefe33;
+            --dark-bg: #050505;
+            --card-bg: #121212;
+        }
+
+        body { background-color: var(--dark-bg); color: #d1d5db; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .neon-border-purple { border: 1px solid var(--neon-purple); box-shadow: 0 0 15px rgba(188, 19, 254, 0.2); }
+        .neon-text-green { color: var(--neon-green); }
+        .neon-text-yellow { color: var(--neon-yellow); }
+        .neon-text-purple { color: var(--neon-purple); }
+        
+        .pt-box { background: linear-gradient(135deg, #1a1a1a 0%, #000 100%); border-left: 4px solid var(--neon-yellow); border-radius: 0 8px 8px 0; }
+        .trap-box { background: rgba(239, 68, 68, 0.1); border: 1px dashed #ef4444; border-radius: 12px; }
+        .grammar-box { background: rgba(59, 130, 246, 0.1); border: 1px solid #3b82f6; border-radius: 12px; }
+
+        .level-tag { font-family: 'Fira Code', monospace; text-transform: uppercase; font-size: 0.7rem; padding: 2px 10px; border-radius: 20px; }
+        .beginner { background: #065f46; color: #34d399; }
+        .advanced { background: #7f1d1d; color: #f87171; }
+
+        .drill-input { background: #000; border: 1px solid #333; color: var(--neon-green); padding: 8px 12px; border-radius: 5px; font-family: 'Fira Code', monospace; font-size: 0.9rem; width: 100%; transition: all 0.3s ease; }
+        .drill-input:focus { border-color: var(--neon-purple); outline: none; box-shadow: 0 0 10px rgba(188, 19, 254, 0.3); }
+        .correct { border-color: var(--neon-green) !important; color: var(--neon-green) !important; }
+        .incorrect { border-color: #ef4444 !important; color: #ef4444 !important; }
+
+        .scroll-glow::-webkit-scrollbar { width: 8px; }
+        .scroll-glow::-webkit-scrollbar-track { background: #111; }
+        .scroll-glow::-webkit-scrollbar-thumb { background: var(--neon-purple); border-radius: 10px; }
+
+        .nuance-card { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s ease; }
+        .nuance-card:hover { background: rgba(255, 255, 255, 0.05); border-color: var(--neon-green); transform: translateY(-2px); }
+    </style>
+</head>
+<body class="scroll-glow">
+
+    <nav class="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b border-purple-900/50 p-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-tighter">
+                <span class="neon-text-purple">GLOBAL</span><span class="neon-text-green">PRO</span>
+                <span class="text-[10px] block text-gray-500 font-normal uppercase tracking-widest text-center">Master Learning Env by Daby</span>
+            </h1>
+            <div class="hidden lg:flex space-x-6 text-[10px] font-bold uppercase tracking-wider">
+                <a href="#workmode" class="hover:neon-text-green transition">01. Remote vs In-Person</a>
+                <a href="#timing" class="hover:neon-text-green transition">02. Presence</a>
+                <a href="#scheduling" class="hover:neon-text-green transition">03. Scheduling Mastery</a>
+                <a href="#trouble" class="hover:neon-text-green transition">04. Tech Friction</a>
+                <a href="#softeners" class="hover:neon-text-green transition">05. Diplomacy</a>
+                <a href="#masterylab" class="bg-purple-900 px-3 py-1 rounded text-white hover:bg-purple-700 transition">Mastery Lab by Daby</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto p-6 md:p-12 space-y-32">
+
+        <header class="py-16 text-center space-y-6">
+            <div class="inline-block px-4 py-1 border border-neon-green text-neon-green text-xs rounded-full mb-4 font-mono uppercase tracking-widest">C-Suite Communication Protocol</div>
+            <h2 class="text-6xl font-black mb-4 text-white leading-tight">Professional English<br><span class="neon-text-yellow underline decoration-purple-600">Executive Hub</span></h2>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto italic">High-impact linguistic tools for Brazilian professionals in Global Markets.</p>
+        </header>
+
+        <section id="workmode" class="space-y-12">
+            <div class="flex items-center space-x-4">
+                <h3 class="text-4xl font-bold neon-text-purple">01. The Hybrid Reality</h3>
+                <div class="h-[2px] flex-grow bg-gradient-to-r from-purple-900 to-transparent"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Expression: In-Person -->
+                <div class="nuance-card p-8 rounded-2xl space-y-4">
+                    <div class="flex justify-between items-start">
+                        <span class="level-tag beginner">Term 01</span>
+                        <h4 class="text-2xl font-bold neon-text-green italic">In-person</h4>
+                    </div>
+                    <p class="text-gray-300">Used to distinguish from "virtual" or "remote" work. It is the physical presence - body in the office or at the company.</p>
+                    <div class="pt-box p-4 text-sm space-y-3">
+                        <p><strong>Scenario A:</strong> <em>Bruno (An accountant in Curitiba) to Emma (A finance Director in London):</em> "We need to verify the original documents <strong>in-person</strong> next week."</p>
+                        <p><strong>Scenario B:</strong> <em>Renata (Totvs) to Client (Mexico City):</em> "Let's have an <strong>in-person</strong> lunch to finalise the contract."</p>
+                    </div>
+                </div>
+
+                <!-- Expression: WFH -->
+                <div class="nuance-card p-8 rounded-2xl space-y-4">
+                    <div class="flex justify-between items-start">
+                        <span class="level-tag advanced">Term 02</span>
+                        <h4 class="text-2xl font-bold neon-text-yellow italic">Work from Home (WFH)</h4>
+                        <h4 class="text-2xl font-bold neon-text-yellow italic">WFH is the international abbreviation for working remotely.</h4>
+                    </div>
+                    <div class="trap-box p-4 text-xs">
+                        <p class="font-bold text-red-400 uppercase mb-1">The Brazilian Trap:</p>
+                        Do NOT say "I'm doing home office - or else, you will become a cabient maker - English speakers will think you are remodeling a room. Use "I am <strong>working from home</strong>."
+                    </div>
+                    <div class="pt-box p-4 text-sm space-y-3">
+                        <p><strong>Scenario A:</strong> <em>Thiago (Dev, Nubank) to Hans (CTO, SAP):</em> "I prefer to <strong>work from home</strong> on Fridays for better (HANDS-ON) deep focus."</p>
+                        <p><strong>Scenario B:</strong> <em>Felipe (HR, SP) to Candidate:</em> "Our team <strong>works from home</strong> three days a week."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timing" class="space-y-12">
+            <div class="flex items-center space-x-4">
+                <h3 class="text-4xl font-bold neon-text-purple">02. Timing & Presence Logic</h3>
+                <div class="h-[2px] flex-grow bg-gradient-to-r from-purple-900 to-transparent"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-6">
+                <div class="nuance-card p-6 rounded-xl space-y-4 border-l-4 border-neon-green">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest">"I'll join in 5"</h5>
+                    <p class="text-[11px]"><strong>Scenario:</strong> <em>Marcelo (Logistics)</em> to <em>Global Team</em>: "Running late from another call, I'll <strong>join in 5 minutes</strong>."</p>
+                </div>
+                <div class="nuance-card p-6 rounded-xl space-y-4 border-l-4 border-neon-purple">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest">"I'm in - you are already inside and waiting for the participants to join"</h5>
+                    <p class="text-[11px]"><strong>Scenario:</strong> <em>Alice (RJ)</em> logs in early to Zoom: "Hi Wei, <strong>I'm in</strong>. Just waiting for the others to connect."</p>
+                </div>
+                <div class="nuance-card p-6 rounded-xl space-y-4 border-l-4 border-neon-yellow">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest">Attend vs Participate</h5>
+                    <div class="bg-black/40 p-3 rounded text-[10px] italic">
+                        <strong>Attend:</strong> Observer/Presence. <strong>Participate:</strong> Active speaker.
+                        <em>"I will <strong>attend</strong> the C-level sync, but only to take notes."</em>
+                    </div>
+                </div>
+            </div>
+
+                <div class="grid lg:grid-cols-3 gap-6">
+                <div class="nuance-card p-6 rounded-xl space-y-4 border-l-4 border-neon-green">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest">"I'll join in 5"</h5>
+                <div class="nuance-card p-6 rounded-xl space-y-4 border-l-4 border-neon-purple">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest">"I'm in"</h5>
+                    <p class="text-[11px]"><strong>Native speakers:</strong> <em>like to say</em> → “I’ll be there with you shortly.” <br><br> <strong>E.g.<br></strong> Sorry, I’m finishing another call. I’ll join you in 5 mins or I will be with you SHORTLY.”</p>
+                </div>
+                <div class="nuance-card p-6 rounded-xl space-y-4 border-l-4 border-neon-yellow">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest">Attend vs Participate</h5>
+                    <div class="bg-black/40 p-3 rounded text-[10px] italic">
+                        <br><br><strong>Attend:</strong> Observer/Presence. <br><br> <strong>Participate:<br></strong> Active speaker - think of a 'PALESTRANTE' or someone who actively contributes to the discussion.
+                        <br><br><br><em>"I will <strong>attend</strong> the C-level sync (sync - is an update meeting), but only to take notes (remember to say 'to take notes - anotar')."</em>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-700">
+                <h5 class="neon-text-green font-bold mb-2">Social Greeting: "Hi guys"</h5>
+                <p class="text-sm">In modern international offices, <strong>"Hi guys"</strong> is 100% gender-neutral (used for males and females). It includes men, women, and mixed groups perfectly.  But if you have only ladies or women, you can say "Hello Ladies!" - avoid 'hi' in this case</p>
+                <div class="grid md:grid-cols-2 gap-4 mt-4">
+                    <p class="text-xs italic">"Hi guys, hope everyone had a great weekend!" (To a group of women executives).</p>
+                    <p class="text-xs italic">"Thanks guys, see you in the next sync." (Closing a mixed meeting).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="scheduling" class="space-y-12">
+            <div class="flex items-center space-x-4">
+                <h3 class="text-4xl font-bold neon-text-purple">03. Scheduling Mastery</h3>
+                <div class="h-[2px] flex-grow bg-gradient-to-r from-purple-900 to-transparent"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <div class="nuance-card p-6 rounded-xl">
+                        <h4 class="text-xl font-bold neon-text-green italic">"I'm wide open (available)"</h4>
+                        <br> <p class="text-sm text-gray-400 mb-4">Meaning: Completely free. My calendar has no conflicts.</p>
+                        <div class="text-[11px] space-y-2">
+                            <p><strong>Scenario 1:</strong> <em>Juliana (Sales, SP)</em> to <em>David (VP, NY)</em>: "Tuesday afternoon <strong>I'm wide open</strong> if you want to walk through the demo."</p>
+                            <br><br><p><strong>Scenario 2:</strong> <em>Lucas (Engineer, Embraer)</em> to <em>Fiona (France)</em>: "Next Friday <strong>I'm wide open</strong> for the technical audit."</p>
+                        </div>
+                    </div>
+
+                    <div class="nuance-card p-6 rounded-xl">
+                        <h4 class="text-xl font-bold neon-text-yellow italic">"Back-to-back meetings - non-stop meetings"</h4>
+                        <p class="text-sm text-gray-400 mb-4">Meaning: One meeting immediately after another. No breaks.</p>
+                        <div class="text-[11px] space-y-2">
+                            <br><p><strong>Scenario 1:</strong> <em>Rodrigo (Itaú)</em> to <em>Team</em>: "I'm <strong>back-to-back</strong> until 4 PM, so I'll check my emails then."</p>
+                            <br><p><strong>Scenario 2:</strong> <em>Beatriz (HR)</em> apologises for being late (do not use 'delay'): "Sorry, I was <strong>back-to-back</strong> all morning and the previous meeting RAN OVER (ULTRAPASSOU)."</p>
+                        </div>
+                    </div>
+
+                    <div class="nuance-card p-6 rounded-xl">
+                        <h4 class="text-xl font-bold neon-text-purple italic">"Pencil in"</h4>
+                        <p class="text-sm text-gray-400 mb-4">Meaning: A non-confirmed, tentative meeting. Flexible.</p>
+                        <div class="text-[11px] space-y-2">
+                            <p><strong>Scenario 1:</strong> <em>Gustavo (CEO)</em> to <em>Investor</em>: "Let's <strong>pencil in</strong> a lunch for Friday, and I'll confirm by Wednesday."</p>
+                            <br><p><strong>Scenario 2:</strong> <em>Camila (Marketing)</em> to <em>Agency</em>: "We can <strong>pencil in</strong> the product launch for Oct 1st, pending the final approval."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="grammar-box p-8 space-y-4">
+                        <h4 class="text-xl font-bold text-blue-400 flex items-center">
+                            <span class="mr-2">📅</span> Mastering Time Prepositions
+                        </h4>
+                        <div class="space-y-4 font-mono text-sm">
+                            <div class="flex items-center border-b border-blue-900/50 pb-2">
+                                <span class="w-16 font-bold text-blue-400">AT</span> 
+                                <span class="text-gray-300">Precise times (At 3 PM / At noon)</span>
+                            </div>
+                            <div class="flex items-center border-b border-blue-900/50 pb-2">
+                                <span class="w-16 font-bold text-blue-400">ON</span> 
+                                <span class="text-gray-300">Dates & Days (On Monday / On July 4th)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="w-16 font-bold text-blue-400">IN</span> 
+                                <span class="text-gray-300">Months / Years / Durations (In October / In 2024)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trap-box p-8 border-red-500/50 bg-red-900/10">
+                        <h4 class="text-xl font-bold text-red-400 uppercase tracking-tighter mb-2 italic">The Agenda Trap</h4>
+                        <p class="text-sm text-gray-300 mb-4">Brazilians often translate <em>"Não tenho agenda"</em> literally as "I don't have agenda." This sounds like you lost your physical book.</p>
+                        <div class="space-y-2 text-xs">
+                            <p><span class="text-red-500 font-bold">WRONG:</span> "I don't have agenda for this Friday."</p>
+                            <p><span class="text-green-500 font-bold">CORRECT:</span> "I'm not available on Friday."</p>
+                            <p><span class="text-green-500 font-bold">CORRECT:</span> "I have a conflict at that time."</p>
+                            <p><span class="text-green-500 font-bold">CORRECT:</span> "I am double booked at that time."</p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-red-900/30">
+                            <p class="text-xs font-bold text-yellow-500 uppercase">Practice Challenge:</p>
+                            <p class="text-[11px] italic mt-1">"Are you free <strong>on</strong> Friday <strong>at</strong> 10 AM?"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trouble" class="space-y-12">
+            <div class="flex items-center space-x-4">
+                <h3 class="text-4xl font-bold neon-text-purple">04. Technical Troubleshooting</h3>
+                <div class="h-[2px] flex-grow bg-gradient-to-r from-purple-900 to-transparent"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div class="nuance-card p-6 rounded-xl border-l-4 border-red-500">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest mb-4">Frustration management in a call</h5>
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest mb-4">MASTER THESE 5 EXPRESSIONS IN 5 DIFFERENT SCENARIOS - DECORA ESTAS EXPRESSOES</h5>
+                    <div class="space-y-4 text-xs">
+                        <p><strong>"My internet is lagging":</strong> Use when there's a delay. <em>"Sorry everyone, my <strong>internet is lagging</strong>, I'll try turning off my camera."</em></p>
+                        <p><strong>"The slide (presentation) is buffering":</strong> For loading issues. <em>"Excuse me, the <strong>slide is buffering</strong>. Give it a moment to load the graphics."</em></p>
+                        <p><strong>"You are breaking up":</strong> For fragmented audio. <em>"Sorry James, <strong>you are breaking up</strong>. Could you repeat that last point?"</em></p>
+                        <p><strong>"There is some background noise":</strong> <em>"Apologies, there's <strong>background noise</strong> from construction here. I'll stay on mute."</em></p>
+                        <p><strong>"I hear you very low":</strong> <em>"Excuse me Sarah, <strong>I hear you very low</strong>. Could you speak closer to the mic?"</em></p>
+                    </div>
+                </div>
+
+                <div class="nuance-card p-6 rounded-xl border-l-4 border-blue-500">
+                    <h5 class="font-bold text-white uppercase text-xs tracking-widest mb-4">Digital Organization</h5>
+                    <div class="space-y-4 text-xs">
+                        <p><strong>"I will bookmark the page" - DO NOT COMPLICATE YOUR LIFE TO SAVE MANY THINGS - we say 'bookmark':</strong> Explaining to a Brazilian: This means saving a URL for later. <br><em>Situation:</em> A client at <em>Google London</em> shares a resource link in the chat. <br><strong>Response:</strong> "Thanks for the link, <strong>I will bookmark this page</strong> for our next review."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="softeners" class="space-y-12">
+            <div class="flex items-center space-x-4">
+                <h3 class="text-4xl font-bold neon-text-purple">05. Diplomatic Softeners</h3>
+                <div class="h-[2px] flex-grow bg-gradient-to-r from-purple-900 to-transparent"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div class="nuance-card p-8 rounded-2xl">
+                    <h4 class="text-xl font-bold neon-text-yellow mb-4 italic">"WOULD YOU MIND" (+ING) - use this structure to be polite and asking for something</h4>
+                    <p class="text-[10px] text-gray-500 mb-4">The ultimate politeness tool. Note: "Speaking up <strong>a bit</strong>" adds an extra layer of diplomacy.</p>
+                    <div class="grid grid-cols-1 gap-2 text-[10px] font-mono">
+                        <div class="bg-black p-2 rounded">01. ...<strong>sharing</strong> the screen?</div>
+                        <div class="bg-black p-2 rounded">02. ...<strong>speaking up a bit</strong>?</div>
+                        <div class="bg-black p-2 rounded">03. ...<strong>repeating</strong> that?</div>
+                        <div class="bg-black p-2 rounded">04. ...<strong>holding</strong> that thought?</div>
+                        <div class="bg-black p-2 rounded">05. ...<strong>clarifying</strong> the target?</div>
+                        <div class="bg-black p-2 rounded">06. ...<strong>forwarding</strong> the deck?</div>
+                        <div class="bg-black p-2 rounded">07. ...<strong>rescheduling</strong>?</div>
+                        <div class="bg-black p-2 rounded">08. ...<strong>recording</strong>?</div>
+                        <div class="bg-black p-2 rounded">09. ...<strong>introducing</strong> the team?</div>
+                        <div class="bg-black p-2 rounded">10. ...<strong>checking</strong> the data?</div>
+                        <div class="bg-black p-2 rounded">10. ...<strong>running</strong> the data?</div>
+                        <div class="bg-black p-2 rounded">10. ...<strong>bringing me</strong> some coffee?</div>
+                    </div>
+                </div>
+
+                <div class="nuance-card p-8 rounded-2xl">
+                    <h4 class="text-xl font-bold neon-text-green mb-4 italic">The Power of "Quite - please learn to use"</h4>
+                    <p class="text-[10px] text-gray-500 mb-4">Softens statements to sound less aggressive and more professional.</p>
+                    <div class="grid grid-cols-1 gap-2 text-[10px] font-mono">
+                        <div class="bg-black p-2 rounded">01. It's <strong>quite</strong> urgent. = do not say it's urgent</div>
+                        <div class="bg-black p-2 rounded">02. I'm <strong>quite</strong> certain.= do not say it's certain</div>
+                        <div class="bg-black p-2 rounded">03. That's <strong>quite</strong> a relief.= do not say it's certain</div>
+                        <div class="bg-black p-2 rounded">04. It was <strong>quite</strong> successful.= do not say it's certain</div>
+                        <div class="bg-black p-2 rounded">05. That's <strong>quite</strong> a challenge.= do not say it's certain</div>
+                        <div class="bg-black p-2 rounded">06. I'm <strong>quite</strong> busy today.= do not say I'm busy</div>
+                        <div class="bg-black p-2 rounded">07. It's <strong>quite</strong> expensive.= do not say it's expensive</div>
+                        <div class="bg-black p-2 rounded">08. I was <strong>quite</strong> surprised.= do not say I was surprised</div>
+                        <div class="bg-black p-2 rounded">09. It's <strong>quite</strong> a long flight.= do not say it's a long flight</div>
+                        <div class="bg-black p-2 rounded">10. The results are <strong>quite</strong> clear.= do not say the results are clear</div>
+                    </div>
+                    <div class="mt-4 p-4 pt-box text-xs">
+                        <strong>"Let me look into that":</strong> Proactive response to unknown info. <em>"I don't have the figures yet, let me <strong>look into that (= vou ver e te falar)</strong>."</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="masterylab" class="py-20 space-y-12">
+            <div class="text-center space-y-4">
+                <h3 class="text-5xl font-black neon-text-purple uppercase tracking-widest">Mastery Lab</h3>
+                <p class="neon-text-green font-mono text-sm">CHALLENGE: APPLY CORPORATE PROTOCOL</p>
+            </div>
+
+            <div class="bg-zinc-900 p-10 rounded-3xl border-2 border-purple-900/50 space-y-8">
+                <div class="space-y-6 max-w-4xl mx-auto text-sm">
+                    <div class="space-y-2">
+                        <p>1. Are you free <input type="text" id="ex1" class="drill-input w-16 inline-block" placeholder="prep."> Monday <input type="text" id="ex1b" class="drill-input w-24 inline-block" placeholder="prep."> 3 PM?</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>2. I don't have any meetings tomorrow, I am <input type="text" id="ex2" class="drill-input w-40 inline-block" placeholder="..."> open.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>3. I have three meetings in a row, I am <input type="text" id="ex3" class="drill-input w-40 inline-block" placeholder="..."> until 6 PM.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>4. The meeting isn't 100% sure yet, but let's <input type="text" id="ex4" class="drill-input w-32 inline-block" placeholder="..."> it in for Thursday.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>5. Brazilian Trap: Instead of "I don't have agenda," I should say "I have a <input type="text" id="ex5" class="drill-input w-32 inline-block" placeholder="...">."</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>6. "Would you mind <input type="text" id="ex6" class="drill-input w-40 inline-block" placeholder="verb+ing"> up a bit? I hear you very low."</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>7. "Sorry, I can't see the chart. The <input type="text" id="ex7" class="drill-input w-40 inline-block" placeholder="..."> is buffering."</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p>8. "I don't have the data now, let me <input type="text" id="ex8" class="drill-input w-24 inline-block" placeholder="..."> into that."</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center space-y-4">
+                    <button onclick="checkMastery()" class="px-8 py-3 bg-purple-600 hover:bg-purple-500 text-white font-bold rounded-full transition transform hover:scale-105 shadow-lg shadow-purple-500/20 uppercase tracking-widest text-xs">Validate Mastery</button>
+                    <p id="resultMsg" class="text-sm font-mono opacity-0 transition-opacity"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black border-t border-purple-900/30 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center opacity-50 text-[10px] uppercase tracking-widest font-bold text-center gap-4">
+            <p>Global Professional Mastery v4.0</p>
+            <p>&copy; 2024 International Communication Protocol | Brazil Management Track</p>
+        </div>
+    </footer>
+
+    <script>
+        const masteryAnswers = {
+            ex1: "on",
+            ex1b: "at",
+            ex2: "wide",
+            ex3: "back-to-back",
+            ex4: "pencil",
+            ex5: "conflict",
+            ex6: "speaking",
+            ex7: "slide",
+            ex8: "look"
+        };
+
+        function checkMastery() {
+            let correct = 0;
+            const total = Object.keys(masteryAnswers).length;
+            const msg = document.getElementById('resultMsg');
+
+            for (let id in masteryAnswers) {
+                const el = document.getElementById(id);
+                if (el.value.trim().toLowerCase().includes(masteryAnswers[id])) {
+                    el.classList.add('correct');
+                    el.classList.remove('incorrect');
+                    correct++;
+                } else {
+                    el.classList.add('incorrect');
+                    el.classList.remove('correct');
+                }
+            }
+
+            msg.style.opacity = "1";
+            if (correct === total) {
+                msg.innerText = "EXCELLENT! YOU ARE READY FOR GLOBAL LEADERSHIP.";
+                msg.className = "text-neon-green font-bold animate-bounce";
+            } else {
+                msg.innerText = `You scored ${correct}/${total}. Review the red fields!`;
+                msg.className = "text-neon-yellow font-bold";
+            }
+        }
+    </script>
+</body>
+</html>
